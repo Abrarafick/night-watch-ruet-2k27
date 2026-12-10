@@ -2,6 +2,11 @@
 
 **RUET CSE Fest 2K27 — BYTE CITY AI Hackathon (Mission 01: Online Preliminary)**
 
+- **Live HTTPS Base URL:** https://night-watch-api-40ys.onrender.com
+- **Health Endpoint:** https://night-watch-api-40ys.onrender.com/health (`HTTP 200 {"status":"ok"}`)
+- **Repository:** https://github.com/Abrarafick/night-watch-ruet-2k27
+- **Deployed Application Commit:** `0546923f54dcfc38e853d762bbd906b87583e1b0`
+
 Night Watch is a deterministic, stateful, real-time banking fraud rule engine exposed over HTTP. It processes concurrent simulated banking nights (`session_id`), maintains whole-number Taka accounting (`posted_balance`, `reserved_balance`, holds, freezes, internal transfers, analyst verdicts, Dhaka-hour analyst capacity), compiles spoken-English fraud rules into typed ASTs on the fly without any runtime LLM, computes all 8 built-in facts and 49 historical `f.*` features, and handles out-of-order, duplicated, and dropped deliveries within the 8-second HTTP timeout.
 
 ---
