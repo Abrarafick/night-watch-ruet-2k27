@@ -1,0 +1,21 @@
+databases:
+  - name: night-watch-db
+    plan: free
+    databaseName: nightwatch
+    user: nightwatch
+
+services:
+  - type: web
+    name: night-watch-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: LOG_LEVEL
+        value: INFO
+      - key: DATABASE_URL
+        fromDatabase:
+          name: night-watch-db
+          property: connectionString
